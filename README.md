@@ -7,6 +7,8 @@ It is a plain static site (HTML, CSS and a little JavaScript, with no build step
 ```
 index.html          English page
 it/index.html       Italian page
+alt/index.html      design 2 (dark green), for comparison
+gemini-preview.html design 3, for comparison (English and Italian)
 assets/css/         styles
 assets/js/          menu, gallery viewer and enquiry form
 assets/img/         photos (named by subject, e.g. chapel-exterior.jpg)
