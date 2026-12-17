@@ -171,6 +171,26 @@
     .reveal.in { opacity: 1; transform: none; }
     @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
 
+    /* Arrival, dining, company */
+    .booking { flex-basis: 100%; margin: 10px 0 0; }
+    .arrival { background: var(--linen); }
+    .path { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 64px; text-align: center; }
+    .path .arch { border-color: var(--gold); margin-bottom: 26px; }
+    .path .arch img { aspect-ratio: 3 / 4; }
+    .path p { color: var(--mute); margin: 0; }
+    .company { margin-top: 72px; }
+    .company h3 { color: var(--gold-soft); font-size: 1.35rem; }
+    .company p { color: #ddd3c3; max-width: 34em; margin: 0 auto 26px; }
+    .dining { background: var(--linen); }
+    .dining .arch { border-color: var(--gold); max-width: 440px; justify-self: end; width: 100%; }
+    .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .pair img { width: 100%; aspect-ratio: 3 / 4.4; object-fit: cover; border: 6px solid var(--linen); }
+    footer .welcome { font-family: var(--serif); font-style: italic; font-size: 1.3rem; letter-spacing: 0; text-transform: none; color: var(--linen); margin: 0 0 14px; }
+    @media (max-width: 1120px) { .bar nav { gap: 16px; } .bar nav a { letter-spacing: .14em; } .monogram { letter-spacing: .2em; } }
+    @media (max-width: 900px) { .dining .arch { justify-self: center; } .dual article { text-align: center; } }
+    footer .monogram { text-align: center; }
+    @media (max-width: 700px) { .path { grid-template-columns: 1fr; gap: 48px; max-width: 360px; } }
+
     @media (max-width: 900px) {
       .bar nav { display: none; }
       .bar .wrap { grid-template-columns: 1fr auto; }
@@ -224,6 +244,7 @@
     </nav>
     <a class="monogram" href="#top">VILLA <span>·</span> PARADISO</a>
     <nav class="right">
+      <a href="#dining">Dining</a>
       <a href="#land">Our land</a>
       <a href="#where">Where</a>
       <a class="cta" href="#enquire">Enquire</a>
@@ -247,6 +268,7 @@
     <div class="hero-foot">
       <a class="btn fill" href="#enquire">Check your date</a>
       <a class="btn" href="#estate">Walk the estate</a>
+      <p class="label booking">Now booking for dates from May 2027</p>
     </div>
   </section>
 
@@ -259,9 +281,25 @@
     </ul>
   </div>
 
-  <section id="chapel">
+  <section id="arrival" class="arrival">
     <div class="wrap center reveal">
       <span class="numeral">I</span>
+      <h2>The Arrival</h2>
+      <p class="intro big">Sometimes the place we choose to marry, or to mark an important occasion, becomes our most treasured memory.</p>
+    </div>
+    <div class="wrap path reveal">
+      <div><div class="arch"><img src="../assets/img/entry-gate.jpg" alt="Iron entrance gates opening onto the linden-lined drive" loading="lazy"></div>
+        <h3>The Gates</h3><p>Massive iron gates open onto a four-hundred-metre drive of ancient linden trees, once believed to hold the powers of healing, devotion and longevity.</p></div>
+      <div><div class="arch"><img src="../assets/img/villa-door.jpg" alt="Carved wooden door with a lion door knocker" loading="lazy"></div>
+        <h3>The Doors</h3><p>Pass through centuries-old filigree gates to the heavy chestnut doors of the villa, its painted rooms and its great hearth.</p></div>
+      <div><div class="arch"><img src="../assets/img/caves.jpg" alt="Etruscan cave openings above the old stone pool" loading="lazy"></div>
+        <h3>The Secret Garden</h3><p>Follow a serpentine path down to the ancient Roman pool and Etruscan caves dating to 300 B.C.</p></div>
+    </div>
+  </section>
+
+  <section id="chapel">
+    <div class="wrap center reveal">
+      <span class="numeral">II</span>
       <h2>The Chapel</h2>
       <p class="intro big">A small consecrated chapel, its vault covered in frescoes, its green door opening onto palms and ancient trees.</p>
     </div>
@@ -269,6 +307,7 @@
       <div class="text l">
         <p>Around twenty of your closest guests sit inside for an intimate ceremony, while everyone else waits on the lawn beneath the trees.</p>
         <p>Because the chapel is consecrated, a Catholic wedding is possible here, by agreement with your priest and the diocese.</p>
+        <p>Its restoration is due to finish at the end of April 2027, ready for the first events in May.</p>
       </div>
       <div class="axis"></div>
       <div class="arch order-first"><img src="../assets/img/chapel-facade.jpg" alt="The chapel's pedimented façade and green door" loading="lazy"></div>
@@ -278,17 +317,17 @@
   <section class="history">
     <div class="wrap reveal">
       <div class="inscription">
-        <span class="numeral">II</span>
+        <span class="numeral">III</span>
         <p class="year">1803</p>
         <h3>A family retreat for more than two centuries</h3>
-        <p class="intro">The villa and its chapel were built by the Costantini Brancadoro family. Their noble seat was Palazzo Savini Costantini in the heart of Acquapendente; this estate was their private seasonal retreat. Today its historic buildings are protected under Italy's heritage rules, which have kept their original character.</p>
+        <p class="intro">Formerly Villa Costantini Brancadoro, the estate was created by the Counts Costantini, who later joined with the Counts Brancadoro of San Benedetto del Tronto, Princes of Fermo. Their noble seat was Palazzo Savini Costantini in the heart of Acquapendente; here they came to rest with family, friends and writers. After nearly fifty years of abandonment, the villa, chapel and olive groves are being carefully restored under Italy's heritage protection.</p>
       </div>
     </div>
   </section>
 
   <section id="estate">
     <div class="wrap center reveal">
-      <span class="numeral">III</span>
+      <span class="numeral">IV</span>
       <h2>The Estate</h2>
       <p class="intro">Ten hectares on the edge of Acquapendente, reached by a private drive and entirely yours for the day.</p>
     </div>
@@ -300,7 +339,7 @@
       <figure class="tile t3"><img src="../assets/img/painted-room.jpg" alt="Period room in the villa with a painted ceiling" loading="lazy">
         <figcaption><h3>Painted Rooms</h3><p>Frescoed ceilings for getting-ready portraits.</p></figcaption></figure>
       <figure class="tile t4"><img src="../assets/img/grotto.jpg" alt="Arched Etruscan caves beneath the villa" loading="lazy">
-        <figcaption><h3>The Etruscan Caves</h3><p>Ancient arched caves beneath the villa, half reclaimed by a wild garden.</p></figcaption></figure>
+        <figcaption><h3>The Etruscan Caves</h3><p>Ancient arched caves beneath the villa, half reclaimed by a wild garden. For photography and filming.</p></figcaption></figure>
       <figure class="tile t5"><img src="../assets/img/lawn-wide.jpg" alt="The wide lawn beside the villa" loading="lazy">
         <figcaption><h3>The Lawn</h3><p>Room for 150 guests, under a marquee or the open sky.</p></figcaption></figure>
       <figure class="tile t6"><img src="../assets/img/bathroom.jpg" alt="Bathroom with a clawfoot tub and painted ceiling" loading="lazy">
@@ -310,7 +349,7 @@
 
   <section id="weddings" class="audiences">
     <div class="wrap center reveal">
-      <span class="numeral">IV</span>
+      <span class="numeral">V</span>
       <h2>For Planners &amp; Productions</h2>
       <p class="intro">We offer the setting. You bring your own team and suppliers: no exclusive vendors and no fixed packages.</p>
     </div>
@@ -337,11 +376,16 @@
         <a class="btn" href="#enquire">Request a recce</a>
       </article>
     </div>
+    <div class="wrap center company reveal">
+      <h3>Company Gatherings</h3>
+      <p>Annual outings, celebrations and team days for up to 150 guests, with your own caterer and suppliers.</p>
+      <a class="btn" href="#enquire">Plan a company event</a>
+    </div>
   </section>
 
   <section>
     <div class="wrap center reveal">
-      <span class="numeral">V</span>
+      <span class="numeral">VI</span>
       <h2>How It Works</h2>
       <p class="intro">The estate is rented by the day. Extra days for set-up, multi-day events and shoots can be arranged.</p>
     </div>
@@ -369,21 +413,35 @@
     </div>
   </section>
 
+  <section id="dining" class="dining">
+    <div class="wrap mirror reveal">
+      <div class="arch"><img src="../assets/img/baguettes.jpg" alt="Homemade baguettes in a wire basket" loading="lazy"></div>
+      <div class="axis"></div>
+      <div class="text r">
+        <span class="numeral">VII</span>
+        <h2>Private Dining</h2>
+        <p>Separately from weddings and events, the villa hosts small private dinners in the garden or beside the great hearth.</p>
+        <p>Chef Ciel's homemade French and Italian breads arrive still warm from the villa ovens, with local sheep's cheeses and wines grown in the volcanic soils of Tuscia.</p>
+      </div>
+    </div>
+  </section>
+
   <section id="land" class="oil">
     <div class="wrap mirror reveal">
       <div class="text l">
-        <span class="numeral">VI</span>
+        <span class="numeral">VIII</span>
         <h2>From Our Land</h2>
-        <p>The olives that grow on the estate are pressed into our own extra virgin olive oil: a small taste of a living countryside estate, not a purpose-built venue.</p>
+        <p>A second private avenue climbs a gentle rise to fields of ancient olive trees. Once abandoned, their twisted trunks and silver-green leaves are producing again.</p>
+        <p>Leccino, Moraiolo, Frantoio and Canino olives give an extra virgin oil of deep emerald green, with a halo of gold.</p>
       </div>
       <div class="axis"></div>
-      <div><img class="label-card" src="../assets/img/olive-oil.jpg" alt="Tins of Villa Paradiso extra virgin olive oil" loading="lazy"></div>
+      <div class="pair"><img src="../assets/img/olive-path.jpg" alt="Tree-lined path leading to the olive groves" loading="lazy"><img src="../assets/img/olive-oil.jpg" alt="Tins of Villa Paradiso extra virgin olive oil" loading="lazy"></div>
     </div>
   </section>
 
   <section id="where">
     <div class="wrap center reveal">
-      <span class="numeral">VII</span>
+      <span class="numeral">IX</span>
       <h2>Where Three Regions Meet</h2>
       <p class="intro">Acquapendente is a medieval town on the Via Francigena, in the green volcanic hills of Tuscia, just south of the Tuscan border.</p>
       <ul class="places">
@@ -399,7 +457,7 @@
 
   <section id="enquire" class="enquire">
     <div class="wrap center reveal">
-      <span class="numeral">VIII</span>
+      <span class="numeral">X</span>
       <h2>Check Your Date</h2>
       <p class="intro">Tell us about your celebration or production, and we will reply with availability and rates.</p>
     </div>
@@ -411,7 +469,7 @@
       <div><label for="t">Occasion</label>
         <select id="t" name="type" required>
           <option value="">Choose one</option>
-          <option>Wedding</option><option>Elopement or vow renewal</option><option>Private celebration</option>
+          <option>Wedding</option><option>Elopement or vow renewal</option><option>Private celebration</option><option>Company gathering</option>
           <option>Film or TV production</option><option>Photo shoot</option><option>Other</option>
         </select></div>
       <div><label for="d">Preferred date</label><input id="d" name="date" type="date"></div>
@@ -427,6 +485,7 @@
 
 <footer>
   <span class="monogram">VILLA · PARADISO</span>
+  <p class="welcome">We welcome you with open arms.</p>
   Acquapendente (VT) · Italy
 </footer>
 
