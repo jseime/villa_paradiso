@@ -1,6 +1,6 @@
 # Villa Paradiso
 
-Website for Villa Paradiso, a private estate with a consecrated frescoed chapel in Aquapendente (VT), Italy, available for weddings and for film and photo shoots.
+Website for Villa Paradiso, a private estate with a consecrated frescoed chapel in Acquapendente (VT), Italy, available for weddings and for film and photo shoots.
 
 It is a plain static site (HTML, CSS and a little JavaScript, with no build step), hosted free on GitHub Pages at **villaparadisotuscia.it**.
 
