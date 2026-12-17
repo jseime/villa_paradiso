@@ -501,7 +501,10 @@
     .hero .img-frame img { object-position: center 62%; }
     #history .img-frame img { object-position: center 70%; }
     .crest-frame { margin-left: 0; }
-    .crest-frame svg { display: block; margin: 0 auto; }
+    .crest-frame { width: 196px; }
+    .crest-frame.footer-crest { width: 104px; }
+    .crest-frame img { height: auto; object-fit: contain; }
+    .rooster { width: 150px; height: auto; margin: 0 0 20px; }
     .crest-frame.footer-crest { margin-left: auto; }
     .photo-strip { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 48px; }
     @media (min-width: 760px) { .photo-strip { grid-template-columns: repeat(4, 1fr); gap: 20px; } }
@@ -696,11 +699,7 @@
         <div class="grid-2 reverse">
           <div>
             <div class="crest-frame">
-              <!-- Replace placeholder with high-res transparent PNG when ready -->
-              <svg width="56" height="64" viewBox="0 0 56 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                <path d="M6 6H50V30C50 45 28 58 28 58C28 58 6 45 6 30V6Z" stroke="#B88B4A" stroke-width="1.5" fill="rgba(184,139,74,0.08)"/>
-                <path d="M28 6V58M6 28H50" stroke="#B88B4A" stroke-width="1" opacity="0.6"/>
-              </svg>
+              <img src="assets/img/coat-of-arms.webp" alt="Coat of arms with a silver lion on a red shield" width="520" height="627" loading="lazy" />
               <span data-i18n="crest_caption">Costantini Brancadoro<br/>Coat of Arms</span>
             </div>
             <span class="eyebrow" data-i18n="hist_eyebrow">Estate History &middot; c. 1803</span>
@@ -794,6 +793,7 @@
       <div class="container">
         <div class="grid-2 reverse">
           <div>
+            <img class="rooster" src="assets/img/rooster.webp" alt="Crowned rooster framed by olive branches" width="560" height="545" loading="lazy" />
             <span class="eyebrow" data-i18n="oil_eyebrow">From Our Land</span>
             <h2 data-i18n="oil_title">Deep emerald olive oil with a halo of gold.</h2>
             <p data-i18n="oil_p1">
@@ -911,9 +911,7 @@
   <footer class="site-footer">
     <div class="container">
       <div class="crest-frame footer-crest">
-        <svg width="36" height="42" viewBox="0 0 56 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <path d="M6 6H50V30C50 45 28 58 28 58C28 58 6 45 6 30V6Z" stroke="#F4F0E8" stroke-width="1.5" opacity="0.6"/>
-        </svg>
+        <img src="assets/img/coat-of-arms.webp" alt="" width="520" height="627" loading="lazy" />
         <span>1803</span>
       </div>
       <p class="footer-welcome" data-i18n="footer_welcome">We welcome you with open arms.</p>

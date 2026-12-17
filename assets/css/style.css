@@ -213,3 +213,4 @@ footer .welcome { flex-basis: 100%; margin: 0 0 6px; font-family: var(--serif); 
 @media (min-width: 761px) and (max-width: 960px) { .nav { gap: 13px; } .nav a { font-size: .8rem; } }
 @media (max-width: 900px) { .audience.three { grid-template-columns: 1fr; } .steps { gap: 18px; } }
 @media (max-width: 640px) { .steps { grid-template-columns: 1fr; gap: 36px; } }
+.rooster { display: block; width: 150px; height: auto; margin: 0 0 22px; }
