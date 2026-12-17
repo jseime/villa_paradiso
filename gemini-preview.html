@@ -498,7 +498,27 @@
     @media (max-width: 639px) { .wide-photo { aspect-ratio: 3 / 2; } }
     .grid-2 h2 { font-size: clamp(1.9rem, 3.2vw, 2.6rem); color: var(--ink); }
     html { scroll-padding-top: 58px; }
-    .hero .img-frame img { object-position: center 62%; }
+    /* Hero: photo behind the copy */
+    .hero { position: relative; isolation: isolate; overflow: hidden; background: var(--ink); padding: 72px 0 36px; }
+    .hero .container { display: flex; flex-direction: column; justify-content: space-between; gap: 56px; min-height: min(74vh, 680px); }
+    .hero-photo { position: absolute; z-index: -1; top: 0; right: 0; bottom: 0; width: 80%; }
+    .hero-photo img { object-position: center 50%; }
+    .hero-photo::after { content: ""; position: absolute; inset: 0; background:
+      linear-gradient(90deg, #1F2B24 0%, rgba(31,43,36,.86) 18%, rgba(31,43,36,.5) 38%, rgba(31,43,36,0) 62%),
+      linear-gradient(0deg, rgba(31,43,36,.92) 0%, rgba(31,43,36,.62) 20%, rgba(31,43,36,0) 42%); }
+    .hero-copy { max-width: 590px; margin-bottom: 0; }
+    .hero h1, .hero .stat-num { color: var(--bg); }
+    .hero h1 { font-size: clamp(2.3rem, 4.3vw, 3.6rem); }
+    .hero-lead { color: rgba(244,240,232,.9); max-width: 520px; }
+    .hero-badge { color: var(--bg); background: rgba(31,43,36,.55); border-color: rgba(244,240,232,.5); }
+    .hero-stats { margin-top: 0; border-top-color: rgba(244,240,232,.35); }
+    .hero .stat-label { color: rgba(244,240,232,.85); }
+    @media (min-width: 640px) and (max-width: 1020px) {
+      .hero-copy { max-width: 58%; }
+      .hero-photo::after { background:
+        linear-gradient(90deg, #1F2B24 0%, rgba(31,43,36,.9) 25%, rgba(31,43,36,.68) 50%, rgba(31,43,36,0) 80%),
+        linear-gradient(0deg, rgba(31,43,36,.95) 0%, rgba(31,43,36,.7) 20%, rgba(31,43,36,0) 42%); }
+    }
     #history .img-frame img { object-position: center 70%; }
     .crest-frame { margin-left: 0; }
     .crest-frame { width: 196px; }
@@ -515,8 +535,13 @@
     .hp { position: absolute; left: -9999px; }
     .form-status { grid-column: 1 / -1; text-align: center; min-height: 1.6em; }
     @media (max-width: 639px) {
-      .hero { padding: 28px 0 44px; }
-      .hero .img-frame.hero-ratio { aspect-ratio: 4 / 5; }
+      .hero { padding: 32px 0 28px; }
+      .hero .container { gap: 250px; min-height: 0; }
+      .hero-photo { width: 100%; top: 32%; }
+      .hero-photo img { object-position: center 60%; }
+      .hero-photo::after { background:
+        linear-gradient(180deg, #1F2B24 0%, rgba(31,43,36,.8) 14%, rgba(31,43,36,0) 42%),
+        linear-gradient(0deg, rgba(31,43,36,.96) 0%, rgba(31,43,36,.88) 24%, rgba(31,43,36,0) 44%); }
       section.editorial { padding: 56px 0; }
       .spec-box { padding: 24px 20px; }
       .distance-list { grid-template-columns: 1fr; }
@@ -560,6 +585,7 @@
   <!-- Hero -->
   <main id="top">
     <section class="hero">
+      <div class="hero-photo"><img src="assets/img/chapel-exterior.jpg" alt="Sunlit ochre façade of the consecrated chapel at Villa Paradiso among palms" fetchpriority="high" /></div>
       <div class="container">
         <div class="hero-copy">
           <span class="hero-badge" data-i18n="hero_badge">Now booking for dates from May 2027</span>
@@ -567,30 +593,23 @@
           <p class="hero-lead" data-i18n="hero_lead">
             An early 19th-century noble retreat on the edge of Acquapendente in Alta Tuscia, Lazio—available by the day for intimate weddings, celebrations, and film or photo productions.
           </p>
-          <div class="hero-stats">
-            <div>
-              <div class="stat-num">10 ha</div>
-              <div class="stat-label" data-i18n="stat_ha">Private countryside</div>
-            </div>
-            <div>
-              <div class="stat-num">150</div>
-              <div class="stat-label" data-i18n="stat_guests">Lawn reception guests</div>
-            </div>
-            <div>
-              <div class="stat-num">~20</div>
-              <div class="stat-label" data-i18n="stat_chapel">Consecrated chapel seats</div>
-            </div>
-            <div>
-              <div class="stat-num" data-i18n="stat_day">1 / day</div>
-              <div class="stat-label" data-i18n="stat_exclusive">Exclusive daily hire</div>
-            </div>
-          </div>
         </div>
-        <div class="img-frame hero-ratio">
-          <img src="assets/img/chapel-exterior.jpg" alt="Sunlit ochre façade of the consecrated chapel at Villa Paradiso among palms" onerror="this.parentElement.classList.add('is-broken')" />
-          <div class="img-fallback">
-            <span>The Consecrated Chapel Façade</span>
-            <small>assets/img/chapel-exterior.jpg</small>
+        <div class="hero-stats">
+          <div>
+            <div class="stat-num">10 ha</div>
+            <div class="stat-label" data-i18n="stat_ha">Private countryside</div>
+          </div>
+          <div>
+            <div class="stat-num">150</div>
+            <div class="stat-label" data-i18n="stat_guests">Lawn reception guests</div>
+          </div>
+          <div>
+            <div class="stat-num">~20</div>
+            <div class="stat-label" data-i18n="stat_chapel">Consecrated chapel seats</div>
+          </div>
+          <div>
+            <div class="stat-num" data-i18n="stat_day">1 / day</div>
+            <div class="stat-label" data-i18n="stat_exclusive">Exclusive daily hire</div>
           </div>
         </div>
       </div>
