@@ -547,6 +547,7 @@
       <a href="#estate" class="qj-link" data-i18n="nav_estate">The Estate</a>
       <a href="#history" class="qj-link" data-i18n="nav_history">History</a>
       <a href="#specs" class="qj-link" data-i18n="nav_specs">Weddings &amp; Filming</a>
+      <a href="#dining" class="qj-link" data-i18n="nav_dining">Private Dining</a>
       <a href="#olive-oil" class="qj-link" data-i18n="nav_oil">From Our Land</a>
       <a href="#location" class="qj-link" data-i18n="nav_location">Location</a>
       <a href="#enquire" class="qj-link" data-i18n="nav_enquire">Enquire</a>
@@ -763,8 +764,33 @@
       </div>
     </section>
 
+    <!-- Isolated Private Dining Section (easy to remove/hide independently) -->
+    <section id="dining" class="editorial alt-bg">
+      <div class="container">
+        <div class="grid-2">
+          <div>
+            <span class="dining-notice" data-i18n="dining_badge">Separate Offering &middot; Not Part of Wedding Hire</span>
+            <h2 data-i18n="dining_title">Intimate Private Dining Experiences</h2>
+            <p data-i18n="dining_p1">
+              Completely distinct from our venue-only wedding rentals (which include no in-house catering), Villa Paradiso occasionally hosts small private dining gatherings in the grotto garden or beside the hearth—featuring Chef Ciel’s homemade French and Italian breads, still warm from the villa ovens, with seasonal local produce, sheep’s cheeses, and wines from the volcanic soils of Tuscia.
+            </p>
+            <p data-i18n="dining_p2">
+              Please note: weddings and large events remain strictly dry-hire with outside catering brought in by your planner.
+            </p>
+          </div>
+          <div class="img-frame ratio-4-3">
+            <img loading="lazy" src="assets/img/bread.jpg" alt="Basket of freshly baked bread rolls" onerror="this.parentElement.classList.add('is-broken')" />
+            <div class="img-fallback">
+              <span>Hearth-Baked Bread</span>
+              <small>assets/img/bread.jpg</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Olive Oil (Story Only) -->
-    <section id="olive-oil" class="editorial alt-bg">
+    <section id="olive-oil" class="editorial">
       <div class="container">
         <div class="grid-2 reverse">
           <div>
@@ -900,7 +926,7 @@
     const translations = {
       en: {
         nav_chapel: "The Chapel", nav_estate: "The Estate", nav_history: "History",
-        nav_specs: "Weddings & Filming", nav_oil: "From Our Land",
+        nav_specs: "Weddings & Filming", nav_dining: "Private Dining", nav_oil: "From Our Land",
         nav_location: "Location", nav_enquire: "Enquire",
         hero_badge: "Now booking for dates from May 2027",
         hero_title: "A frescoed chapel, ten hectares of countryside, and the day is yours.",
@@ -942,6 +968,10 @@
         bring_4: "Portable restrooms for large receptions or unit base",
         bring_5: "Florals, styling, décor, and production equipment",
         bring_6: "Note: No rates are published online—enquire for availability",
+        dining_badge: "Separate Offering · Not Part of Wedding Hire",
+        dining_title: "Intimate Private Dining Experiences",
+        dining_p1: "Completely distinct from our venue-only wedding rentals (which include no in-house catering), Villa Paradiso occasionally hosts small private dining gatherings in the grotto garden or beside the hearth—featuring Chef Ciel’s homemade French and Italian breads, still warm from the villa ovens, with seasonal local produce, sheep’s cheeses, and wines from the volcanic soils of Tuscia.",
+        dining_p2: "Please note: weddings and large events remain strictly dry-hire with outside catering brought in by your planner.",
         oil_eyebrow: "From Our Land",
         oil_title: "Deep emerald olive oil with a halo of gold.",
         oil_p1: "A second private avenue of towering linden trees (tigli) climbs a gentle rise to the estate’s ancient olive groves overlooking the surrounding hills. Once abandoned, these twisted trunks and silver-green canopies are again pressed into the estate’s own extra virgin olive oil.",
@@ -972,7 +1002,7 @@
       },
       it: {
         nav_chapel: "La Cappella", nav_estate: "La Tenuta", nav_history: "Storia",
-        nav_specs: "Matrimoni e Set", nav_oil: "Dalla Nostra Terra",
+        nav_specs: "Matrimoni e Set", nav_dining: "Cene Private", nav_oil: "Dalla Nostra Terra",
         nav_location: "Posizione", nav_enquire: "Richiedi Informazioni",
         hero_badge: "Prenotazioni aperte per date da maggio 2027",
         hero_title: "Una cappella affrescata, dieci ettari di campagna, e la giornata è vostra.",
@@ -1014,6 +1044,10 @@
         bring_4: "Bagni mobili per grandi ricevimenti o campo base",
         bring_5: "Fiori, allestimenti, decorazioni e attrezzature tecniche",
         bring_6: "Nota: non pubblichiamo tariffe online—richiedi disponibilità",
+        dining_badge: "Servizio Separato · Non Incluso nei Matrimoni",
+        dining_title: "Esperienze di Cena Privata",
+        dining_p1: "Completamente distinto dall’affitto solo location per matrimoni (privo di catering interno), Villa Paradiso ospita occasionalmente piccole cene private nel giardino delle grotte o accanto al camino, con i pani francesi e italiani fatti in casa da Chef Ciel, ancora caldi di forno, prodotti locali di stagione, pecorini e vini dei suoli vulcanici della Tuscia.",
+        dining_p2: "Nota bene: i matrimoni e i grandi eventi restano strettamente in formula solo location con catering esterno.",
         oil_eyebrow: "Dalla Nostra Terra",
         oil_title: "Olio extra vergine color smeraldo con riflessi d’oro.",
         oil_p1: "Un secondo viale privato di alti tigli sale verso gli uliveti secolari affacciati sulle colline circostanti. Un tempo abbandonati, questi ulivi vengono oggi nuovamente franti per produrre l’olio extra vergine della tenuta.",
